@@ -1,0 +1,180 @@
+const styles = StyleSheet.create({
+    container: {
+      flex: 1,
+      backgroundColor: '#f5f5f5',
+    },
+    scrollContainer: {
+      flexGrow: 1,
+      justifyContent: 'center',
+      padding: 20,
+    },
+    listContainer: {
+      padding: 16,
+    },
+    title: {
+      fontSize: 32,
+      fontWeight: 'bold',
+      textAlign: 'center',
+      marginBottom: 8,
+      color: '#333',
+    },
+    subtitle: {
+      fontSize: 16,
+      textAlign: 'center',
+      marginBottom: 30,
+      color: '#666',
+    },
+    inputContainer: {
+      marginBottom: 16,
+    },
+    label: {
+      fontSize: 16,
+      fontWeight: '600',
+      marginBottom: 8,
+      color: '#333',
+    },
+    input: {
+      backgroundColor: 'white',
+      borderWidth: 1,
+      borderColor: '#ddd',
+      borderRadius: 8,
+      padding: 12,
+      fontSize: 16,
+    },
+    textArea: {
+      backgroundColor: 'white',
+      borderWidth: 1,
+      borderColor: '#ddd',
+      borderRadius: 8,
+      padding: 12,
+      fontSize: 16,
+      height: 100,
+      textAlignVertical: 'top',
+    },
+    inputError: {
+      borderColor: '#FF4444',
+    },
+    errorText: {
+      color: '#FF4444',
+      fontSize: 14,
+      marginTop: 4,
+    },
+    dateButton: {
+      backgroundColor: 'white',
+      borderWidth: 1,
+      borderColor: '#ddd',
+      borderRadius: 8,
+      padding: 12,
+    },
+    dateButtonText: {
+      fontSize: 16,
+      color: '#333',
+    },
+    button: {
+      backgroundColor: '#2196F3',
+      padding: 16,
+      borderRadius: 8,
+      alignItems: 'center',
+      marginTop: 20,
+    },
+    buttonDisabled: {
+      opacity: 0.6,
+    },
+    buttonText: {
+      color: 'white',
+      fontSize: 18,
+      fontWeight: '600',
+    },
+    linkButton: {
+      marginTop: 16,
+      alignItems: 'center',
+    },
+    linkText: {
+      color: '#2196F3',
+      fontSize: 16,
+    },
+    logoutButton: {
+      marginRight: 16,
+    },
+    eventCard: {
+      backgroundColor: 'white',
+      borderRadius: 12,
+      padding: 16,
+      marginBottom: 12,
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 2 },
+      shadowOpacity: 0.1,
+      shadowRadius: 4,
+      elevation: 3,
+    },
+    eventTitle: {
+      fontSize: 20,
+      fontWeight: 'bold',
+      color: '#333',
+      marginBottom: 8,
+    },
+    eventDescription: {
+      fontSize: 16,
+      color: '#666',
+      marginBottom: 12,
+    },
+    eventDetails: {
+      fontSize: 14,
+      color: '#888',
+      marginBottom: 4,
+    },
+    eventActions: {
+      flexDirection: 'row',
+      justifyContent: 'flex-end',
+      marginTop: 12,
+      gap: 12,
+    },
+    favoriteButton: {
+      padding: 8,
+    },
+    editButton: {
+      padding: 8,
+    },
+    deleteButton: {
+      padding: 8,
+    },
+    removeButton: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'center',
+      marginTop: 12,
+      padding: 8,
+      backgroundColor: '#FFF5F5',
+      borderRadius: 8,
+      gap: 8,
+    },
+    removeButtonText: {
+      color: '#FF4444',
+      fontSize: 16,
+      fontWeight: '600',
+    },
+    fab: {
+      position: 'absolute',
+      bottom: 20,
+      right: 20,
+      backgroundColor: '#2196F3',
+      width: 60,
+      height: 60,
+      borderRadius: 30,
+      justifyContent: 'center',
+      alignItems: 'center',
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 2 },
+      shadowOpacity: 0.25,
+      shadowRadius: 4,
+      elevation: 5,
+    },
+    emptyText: {
+      textAlign: 'center',
+      fontSize: 16,
+      color: '#666',
+      marginTop: 50,
+    },
+  });
+  
+  export default styles;
